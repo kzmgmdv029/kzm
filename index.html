@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KZM DESIGN — дизайн, разработка и продвижение</title>
+<meta name="description" content="KZM DESIGN: фирменный стиль, сайты и продвижение, которые приводят клиентов.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#2a2bff; --blue-deep:#1415b8; --yellow:#ffd60a; --pink:#ff5c9d;
+  --ink:#0c0c3a; --paper:#f1f0ff; --text:#0c0c3a; --muted:#4b4b86;
+  --disp:'Unbounded','Arial Black','Helvetica Neue',sans-serif;
+  --body:'Onest','Segoe UI',Arial,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#15154f;--text:#f1f0ff;--muted:#b4b3ee}}
+:root[data-theme="dark"]{--paper:#15154f;--text:#f1f0ff;--muted:#b4b3ee}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:400 17px/1.55 var(--body);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--disp);margin:0;line-height:1.05;letter-spacing:-.02em}
+
+/* hero */
+.hero{background:#7d8dff;color:var(--paper);min-height:100vh;min-height:100svh;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.hero nav{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;max-width:1180px;width:100%;margin:0 auto}
+.logo{font:900 18px var(--disp);text-decoration:none;color:var(--paper)}
+.logo i{font-style:normal;color:var(--yellow)}
+.hero nav a.cta-s{background:var(--yellow);color:var(--ink);padding:10px 18px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none}
+.hero-main{flex:1;display:flex;flex-direction:column;justify-content:center;max-width:1180px;width:100%;margin:0 auto;padding:0 24px 40px}
+.big{font:900 clamp(64px,16vw,210px)/.85 var(--disp);letter-spacing:-.06em;display:flex;gap:.02em;margin:0 0 24px -.04em;user-select:none}
+.big span{display:inline-block;transition:transform .25s ease-out;will-change:transform}
+.big span{color:#fff}
+.slogan{font:700 clamp(16px,2.2vw,24px)/1.2 var(--disp);max-width:30ch;margin-bottom:16px;color:#000}
+.sub{max-width:52ch;color:#d6d5ff;margin:0 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:16px 28px;border-radius:99px;font-weight:700;text-decoration:none;border:2px solid var(--paper);transition:transform .15s,background .15s,color .15s}
+.btn.main{background:var(--paper);color:var(--blue-deep)}
+.btn:hover{transform:translateY(-3px)}
+.btn.ghost:hover{background:var(--paper);color:var(--blue-deep)}
+.dot{position:absolute;right:-6vw;top:14vh;width:30vw;max-width:380px;aspect-ratio:1;border-radius:50%;background:var(--pink);mix-blend-mode:normal;opacity:.55;animation:float 9s ease-in-out infinite}
+@keyframes float{50%{transform:translate(-30px,40px) scale(1.08)}}
+
+.hero{color:#000}
+.hero .logo,.hero .logo i,.hero .sub,.hero nav a.cta-s{color:#000}
+.hero .btn{border-color:#000;color:#000}
+.hero .btn.main{background:#f1f0ff}
+.hero .btn.ghost:hover{background:#000;color:#fff}
+
+/* marquee */
+.marq{background:#2a2bff;color:#fff;overflow:hidden;white-space:nowrap}
+.marq div{display:inline-block;padding:14px 0;font:900 clamp(16px,2.4vw,24px) var(--disp);animation:slide 28s linear infinite}
+.marq span{margin:0 22px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:clamp(64px,10vw,120px) 0}
+h2{font-size:clamp(30px,5.4vw,64px);max-width:16ch;margin-bottom:16px}
+.lead{color:var(--muted);max-width:56ch;margin:0 0 48px}
+
+/* services */
+.svc{display:grid;gap:14px}
+.svc details{border-radius:28px;padding:0;overflow:hidden;color:var(--ink)}
+.svc details{background:#7d8dff;color:#000}
+.svc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:clamp(22px,4vw,40px)}
+.svc summary::-webkit-details-marker{display:none}
+.svc summary h3{font-size:clamp(20px,3vw,34px)}
+.svc summary small{display:block;font:500 16px var(--body);letter-spacing:0;margin-top:10px;max-width:40ch}
+.plus{flex:none;width:54px;height:54px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font:700 28px var(--disp);transition:transform .3s}
+details[open] .plus{transform:rotate(45deg)}
+.svc ul{margin:0;padding:0 clamp(22px,4vw,40px) clamp(24px,4vw,40px);list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 28px;font-weight:500}
+.svc li::before{content:"✦ ";}
+
+/* process */
+.proc{background:var(--ink);color:#f1f0ff}
+.proc .lead{color:#b4b3ee}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;counter-reset:s}
+.step{border-top:4px solid var(--yellow);padding-top:18px;counter-increment:s}
+.step:nth-child(2){border-color:var(--pink)}.step:nth-child(3){border-color:#9fb4ff}.step:nth-child(4){border-color:var(--paper)}
+.step::before{content:counter(s);font:900 56px var(--disp);display:block;opacity:.9}
+.step h3{font-size:20px;margin:6px 0 8px;letter-spacing:0}
+.step p{margin:0;color:#c8c7f5}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.why div{padding:28px;border-radius:24px;background:#2a2bff;color:#fff}
+.why h3{font-size:22px;margin-bottom:10px;letter-spacing:0}
+.why p{margin:0;opacity:.85}
+
+/* contact */
+.contact{background:#7d8dff;color:#000;text-align:left}
+.contact h2{font-size:clamp(28px,4.6vw,56px);max-width:18ch}
+.contact .btn{border-color:var(--ink);color:var(--ink)}
+.contact .btn.main{background:var(--ink);color:var(--paper)}
+.contact .btn.ghost:hover{background:var(--ink);color:var(--paper)}
+footer{background:var(--ink);color:#b4b3ee;padding:26px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <nav>
+    <a class="logo" href="#top">KZM<i>.</i>DESIGN</a>
+    <a class="cta-s" href="#contact">Обсудить проект</a>
+  </nav>
+  <div class="hero-main" id="top">
+    <h1 class="big" id="big" aria-label="KZM"><span>K</span><span>Z</span><span>M</span></h1>
+    <p class="slogan">Мы делаем так, что вас невозможно пропустить.</p>
+    <p class="sub">Дизайн, который запоминается. Сайты, которые продают. Продвижение, которое приводит клиентов. Всё в одной студии.</p>
+    <div class="btns">
+      <a class="btn main" href="#contact">Хочу такой же результат</a>
+      <a class="btn ghost" href="#services">Что мы делаем</a>
+    </div>
+  </div>
+</header>
+
+<div class="marq" aria-hidden="true"><div>
+  <span>Выделяйтесь, а не вписывайтесь ✦</span><span>Красиво — это когда продаёт ✦</span><span>Ваш бренд заслуживает внимания ✦</span><span>Не шаблон. Ваш стиль ✦</span><span>Сайт, который работает, пока вы спите ✦</span>
+  <span>Выделяйтесь, а не вписывайтесь ✦</span><span>Красиво — это когда продаёт ✦</span><span>Ваш бренд заслуживает внимания ✦</span><span>Не шаблон. Ваш стиль ✦</span><span>Сайт, который работает, пока вы спите ✦</span>
+</div></div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Три навыка. Один результат.</h2>
+    <p class="lead">Нажмите на направление, чтобы увидеть, что входит в работу.</p>
+    <div class="svc">
+      <details>
+        <summary><div><h3>Дизайн</h3><small>Бренд, который узнают с первого взгляда и не путают с конкурентами.</small></div><span class="plus">+</span></summary>
+        <ul><li>Логотип и фирменный стиль</li><li>Брендбук и гайдлайны</li><li>UI/UX-дизайн сайтов и приложений</li><li>Упаковка и полиграфия</li><li>Дизайн соцсетей и презентаций</li></ul>
+      </details>
+      <details>
+        <summary><div><h3>Разработка</h3><small>Быстрые сайты, которые превращают посетителей в заявки.</small></div><span class="plus">+</span></summary>
+        <ul><li>Лендинги и сайты-визитки</li><li>Корпоративные сайты и интернет-магазины</li><li>Адаптив под любые экраны</li><li>Интеграции: CRM, оплата, аналитика</li><li>Поддержка и развитие после запуска</li></ul>
+      </details>
+      <details>
+        <summary><div><h3>Продвижение</h3><small>Находим ваших клиентов и приводим их к вам.</small></div><span class="plus">+</span></summary>
+        <ul><li>SEO и выход в топ поиска</li><li>Таргет и контекстная реклама</li><li>SMM и контент-стратегия</li><li>Email и мессенджер-рассылки</li><li>Сквозная аналитика и отчёты</li></ul>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="proc">
+  <div class="wrap">
+    <h2>От идеи до заявок за четыре шага</h2>
+    <p class="lead">Без тумана и затянутых сроков. На каждом этапе вы знаете, что происходит.</p>
+    <div class="steps">
+      <div class="step"><h3>Разбираемся</h3><p>Изучаем бизнес, аудиторию и конкурентов. Фиксируем цель и срок.</p></div>
+      <div class="step"><h3>Проектируем</h3><p>Собираем структуру и концепцию. Вы утверждаете направление до начала работы.</p></div>
+      <div class="step"><h3>Создаём</h3><p>Рисуем, верстаем, программируем. Показываем промежуточные версии.</p></div>
+      <div class="step"><h3>Запускаем</h3><p>Публикуем, подключаем рекламу и аналитику, смотрим на цифры и улучшаем.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Почему выбирают KZM</h2>
+    <p class="lead">Мы не продаём красивые картинки. Мы делаем инструмент для роста вашего бизнеса.</p>
+    <div class="why">
+      <div><h3>Стратегия, а не вкус</h3><p>Каждое решение в дизайне связано с вашей целью: заявками, продажами, узнаваемостью.</p></div>
+      <div><h3>Всё под одной крышей</h3><p>Дизайнер, разработчик и маркетолог работают вместе. Вам не нужно собирать команду.</p></div>
+      <div><h3>Честные сроки и цена</h3><p>Фиксируем стоимость и дедлайн в договоре. Никаких доплат в конце.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Давайте сделаем ваш бренд громким</h2>
+    <p class="lead" style="color:var(--ink);opacity:.8">Расскажите о задаче. Ответим в течение дня и предложим первые идеи бесплатно.</p>
+    <div class="btns">
+      <a class="btn main" href="https://t.me/kzm_design" target="_blank" rel="noopener">Написать в Telegram</a>
+      <a class="btn ghost" href="mailto:hello@kzm.design">hello@kzm.design</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 KZM DESIGN</span><span>Дизайн. Разработка. Продвижение.</span></div></footer>
+
+<script>
+(function(){
+  var big=document.getElementById('big');
+  if(!big||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var L=big.children;
+  addEventListener('pointermove',function(e){
+    var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+    for(var i=0;i<L.length;i++){
+      var k=(i+1)*14;
+      L[i].style.transform='translate('+(x*k)+'px,'+(y*k)+'px) rotate('+(x*(i-1)*6)+'deg)';
+    }
+  });
+})();
+</script>
+</body>
+</html>
